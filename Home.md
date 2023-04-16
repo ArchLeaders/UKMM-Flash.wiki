@@ -3,7 +3,7 @@
 UKMM Flash is a mod processing tool designed to make mod development quick and easy.<br>
 It uses [U-King Mod Manager](https://github.com/NiceneNerd/ukmm) by [Nicene Nerd](https://github.com/NiceneNerd/) behind the scenes to quickly process the mod files with limited user interactions.
 
-> *[Setup >]()*
+> *[Setup >](https://github.com/ArchLeaders/UKMM-Flash/wiki/Setup)*
 
 ## Features
 
