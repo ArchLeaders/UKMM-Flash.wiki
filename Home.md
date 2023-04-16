@@ -30,7 +30,7 @@ More actions can be added in future, if you have any ideas, please make a [featu
 
 When you are ready to publish your mod, you can use this function to package your mod into a UKMM mod zip.
 
-### Fetch Files
+### Fetch files
 
 Quickly copy files from your game dump into your mod folder. This function will also except a wild-card pattern for fetching multiple files.
 
