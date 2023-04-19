@@ -36,6 +36,10 @@ my-mod/
 
 ***Note: UKMM-Flash will always assume a `build` folder exists, make sure your mod is formatted correctly before using UKMM-Flash.***
 
+## UKMM One Time Setup
+
+As a temporary workaround, it's required to create a new profile in UKMM before deploying your mod with UKMM-Flash. The profile name must match the mod name exactly. The name will be the mod folder name, which is also displayed in the UKMM-Flash user interface.
+
 ---
 
 *Work in progress...*
